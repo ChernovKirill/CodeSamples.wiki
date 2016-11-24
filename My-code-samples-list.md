@@ -5,4 +5,4 @@ I create this project for my programming code examples publishing but some of ex
 Below you can see full list of the code samples with brief description:
 
 1. [ImportTreeFromCSV2DB project](https://github.com/ChernovKirill/ImportTreeFromCSV2DB/wiki)
-2. [Spiral enumeration in hex-geometry with points coordinate calculation](https://github.com/ChernovKirill/CodeSamples/blob/master/numeration.cpp)
+2. [Spiral enumeration in hex-geometry with points coordinates calculation](https://github.com/ChernovKirill/CodeSamples/blob/master/numeration.cpp)
